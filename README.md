@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/cover.webp" alt="Cover: Small States and the Governance of Strategic Space Dependence" width="100%"></p>
+<p align="center"><picture><source media="(max-width: 645px), (min-width: 768px) and (max-width: 961px)" srcset="https://raw.githubusercontent.com/LetaoOuyang/LAW-Small-States-and-the-Governance-of-Strategic-Space-Dependence/main/assets/cover-mobile.webp"><img src="assets/cover.webp" alt="Cover: Small States and the Governance of Strategic Space Dependence" width="100%"></picture></p>
 
 # Small States and the Governance of Strategic Space Dependence
 
@@ -101,7 +101,7 @@ procurement terms and the financial test as a checklist.
 
 ## How the argument was built
 
-<p align="center"><img src="assets/route.webp" alt="The Article's logic as a network: three motivations, seven bodies of authority, four insights, three rules and two rejected alternatives, four cases, six findings and five instruments, joined by 40 typed links, one of which runs backwards from a finding to a rule." width="100%"></p>
+<p align="center"><a href="assets/route.webp"><picture><source media="(max-width: 645px), (min-width: 768px) and (max-width: 961px)" srcset="https://raw.githubusercontent.com/LetaoOuyang/LAW-Small-States-and-the-Governance-of-Strategic-Space-Dependence/main/assets/readme/network.svg"><img src="assets/route.webp" alt="The Article's logic as a network: three motivations, seven bodies of authority, four insights, three rules and two rejected alternatives, four cases, six findings and five instruments, joined by 40 typed links, one of which runs backwards from a finding to a rule." width="100%"></picture></a></p>
 
 *The route is a network. The concept of control, the cases and the standard were worked out against each other.*
 
