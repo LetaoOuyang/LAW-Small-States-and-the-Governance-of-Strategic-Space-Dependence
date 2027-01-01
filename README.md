@@ -2,9 +2,10 @@
 
 # Small States and the Governance of Strategic Space Dependence
 
-**Letao (Theodore) Ouyang** · Duke Law School · December 2024; revised November 2026
+**Letao (Theodore) Ouyang** · Duke Law School · December 2024; revised November 2026
 
-[Article](manuscript/small-states-and-the-governance-of-strategic-space-dependence.md) · [PDF](paper/paper.pdf) · [Argument map](docs/argument-map.md) · [Proposal](docs/proposal.md) · [Research route](docs/research-route.md) · [Literature](docs/literature.md)
+<p><a href="manuscript/small-states-and-the-governance-of-strategic-space-dependence.md" title="Article"><img src="assets/readme/article.svg" alt="Article" width="32%" height="42" align="top"></a><a href="paper/paper.pdf" title="PDF"><img src="assets/readme/pdf.svg" alt=" · PDF" width="34%" height="42" align="top"></a><a href="docs/argument-map.md" title="Argument map"><img src="assets/readme/argument-map.svg" alt=" · Argument map" width="34%" height="42" align="top"></a><br>
+<a href="docs/proposal.md" title="Proposal"><img src="assets/readme/proposal.svg" alt=" · Proposal" width="32%" height="42" align="top"></a><a href="docs/research-route.md" title="Research route"><img src="assets/readme/research-route.svg" alt=" · Research route" width="34%" height="42" align="top"></a><a href="docs/literature.md" title="Literature"><img src="assets/readme/literature.svg" alt=" · Literature" width="34%" height="42" align="top"></a></p>
 
 > When a small state relies on foreign space infrastructure, what exactly has it given up, and what does it owe its own public before it does so?
 
@@ -130,6 +131,6 @@ Letao (Theodore) Ouyang, *Small States and the Governance of Strategic Space Dep
 <https://www.theodoreoy.com/experience/small-states-and-the-governance-of-strategic-space-dependence/>. See
 [CITATION.cff](CITATION.cff).
 
-[theodore.oy2025@gmail.com](mailto:theodore.oy2025@gmail.com) · [10@alumni.duke.edu](mailto:10@alumni.duke.edu)
+<p align="center"><sub><a href="mailto:theodore.oy2025@gmail.com">theodore.oy2025@gmail.com</a> · <a href="mailto:10@alumni.duke.edu">10@alumni.duke.edu</a></sub></p>
 
 © Letao (Theodore) Ouyang. All rights reserved.
